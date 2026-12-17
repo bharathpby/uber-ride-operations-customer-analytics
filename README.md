@@ -1,24 +1,25 @@
 # Uber Ride Operations & Customer Analytics
 
+### SQL | Power BI | DAX | Power Query
+
 ## Project Overview
 
-This project analyzes 150,000 Uber ride bookings to understand ride performance, customer and driver cancellations, vehicle demand, payment methods, and operational efficiency.
+This project focuses on analyzing 150,000 Uber ride bookings to understand ride performance, customer and driver cancellations, vehicle demand, payment behavior, and operational efficiency.
 
-The objective is to identify operational challenges and provide data-driven insights to improve ride completion and customer experience.
+The objective is to identify operational challenges, understand booking patterns, and generate actionable business insights to improve ride completion and customer experience.
 
-## Business Problem
+## Business Problems
 
-The analysis focuses on the following business questions:
-
-- What is the overall booking completion rate?
+- What is the overall booking and ride completion performance?
 - What are the major reasons for customer and driver cancellations?
-- Which vehicle type generates the highest booking demand?
-- Which pickup locations have the highest booking activity?
+- Which vehicle type has the highest booking demand?
+- Which pickup locations generate the highest booking volume?
 - What are the major reasons for incomplete rides?
 - Which payment methods contribute the highest booking value?
-- How do ride distance and customer ratings vary?
+- How do ride distance and ratings vary across vehicle types?
+- What are the busiest booking periods?
 
-## Dataset
+## Dataset Overview
 
 - Total Records: 150,000
 - Total Columns: 21
@@ -26,13 +27,15 @@ The analysis focuses on the following business questions:
 
 ## Tools & Technologies
 
-- MySQL
-- Microsoft Power BI
-- Power Query
-- DAX
-- Microsoft Excel
+| Tool | Purpose |
+|---|---|
+| MySQL | Data analysis and SQL queries |
+| Power BI | Interactive dashboard development |
+| Power Query | Data cleaning and transformation |
+| DAX | KPI calculations and measures |
+| Excel | Initial data exploration |
 
-## Key KPIs
+## Key Performance Indicators
 
 | KPI | Value |
 |---|---:|
@@ -44,19 +47,19 @@ The analysis focuses on the following business questions:
 | Incomplete Rides | 9K |
 | No Driver Found | 10.5K |
 
-## Dashboard Pages
+## Dashboard Preview
 
-### 01. Executive Overview
+### Executive Overview
 
-Overall booking performance, completion rate, cancellations, and key operational KPIs.
+![Executive Overview](Executive_Overview.png)
 
-### 02. Ride Demand & Operational Analysis
+### Ride Demand & Operational Analysis
 
-Vehicle demand, pickup locations, booking trends, payment methods, and ride performance.
+![Ride Demand and Payment Analysis](Ride_Demand_and_Payment_Analysis.png)
 
-### 03. Business Insights & Recommendations
+### Business Insights & Recommendations
 
-Key business findings, operational challenges, and recommendations based on the analysis.
+![Business Insights and Recommendations](Business_Insights_and_Recommendations.png)
 
 ## Key Business Insights
 
@@ -65,69 +68,51 @@ Key business findings, operational challenges, and recommendations based on the 
 - Customer cancellations accounted for 7% of total bookings.
 - Auto recorded the highest booking demand.
 - Wrong Address was the most common customer cancellation reason.
+- No Driver Found accounted for 7% of total bookings.
 
 ## Business Recommendations
 
-- Reduce driver cancellations.
-- Improve driver availability.
+- Reduce driver cancellations by investigating major cancellation reasons.
+- Improve driver availability in high-demand locations.
 - Address common customer cancellation reasons.
-- Optimize vehicle availability in high-demand locations.
+- Optimize vehicle availability based on booking demand.
 - Investigate incomplete rides and their reasons.
-- Monitor payment and booking value trends.
-
-## Project Structure
-
-```text
-Uber-Ride-Operations-Customer-Analytics/
-│
-├── Dataset/
-├── SQL/
-├── PowerBI/
-├── Screenshots/
-└── README.md
-```
-
-## Dashboard Preview
-
-### 01. Executive Overview
-
-![Executive Overview](Screenshots/01_Executive_Overview.png)
-
-### 02. Ride Demand & Operational Analysis
-
-![Ride Demand and Operational Analysis](Screenshots/02_Ride_Demand_and_Payment_Analysis.png)
-
-### 03. Business Insights & Recommendations
-
-![Business Insights and Recommendations](Screenshots/03_Business_Insights_and_Recommendations.png)
+- Monitor booking value and payment trends.
 
 ## SQL Analysis
 
-SQL concepts used:
+SQL concepts used in this project:
 
 - Aggregate Functions
 - GROUP BY and ORDER BY
-- CTEs
+- Common Table Expressions (CTEs)
 - Subqueries
 - Window Functions
 - RANK and DENSE_RANK
 - LAG
 - Date and Time Analysis
 
-## Skills Demonstrated
+## Project Structure
 
-- Data Cleaning
-- Data Analysis
-- SQL Querying
-- Data Visualization
-- Dashboard Development
-- Business Intelligence
-- Analytical Thinking
+```text
+Uber-Ride-Operations-Customer-Analytics/
+│
+├── uber_data.csv
+├── uber_analysis.sql
+├── Uber_Dashboard.pbix
+├── Executive_Overview.png
+├── Ride_Demand_and_Payment_Analysis.png
+├── Business_Insights_and_Recommendations.png
+├── LICENSE
+└── README.md
+```
 
-## Project Outcome
+## Conclusion
 
-Developed an interactive Power BI dashboard supported by SQL analysis to identify booking trends, cancellation patterns, vehicle demand, and operational improvement opportunities.
+This project demonstrates how SQL and Power BI can be used to analyze ride-hailing operations, identify booking and cancellation patterns, evaluate vehicle demand, and communicate business insights through interactive dashboards.
 
 ## Author
 
 **Bharath Yadav Pogaku**
+
+Aspiring Data Analyst
